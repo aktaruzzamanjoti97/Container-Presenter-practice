@@ -19,7 +19,7 @@ This project demonstrates the **Container-Presenter** (also known as Smart/Dumb 
 
 ### Project Structure
 
-```text`
+```text
 src/
 ├── App.jsx                                  # Root component
 ├── with-pattern/
